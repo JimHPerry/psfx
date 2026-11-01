@@ -389,6 +389,64 @@ export async function registerPSFXDatabase(prefix) {
                 }
             }
         },
+        "thaumaturgy": {
+            "v1": {
+                "base-layers": {
+                    "001": {
+                        "03" : `${prefix}/library/cantrips/thaumaturgy/v1/base-layers/thaumaturgy-base-layer-001-03.ogg`,
+                    },
+                    "002": {
+                        "03" : `${prefix}/library/cantrips/thaumaturgy/v1/base-layers/thaumaturgy-base-layer-002-03.ogg`,
+                    },
+                    "003": {
+                        "03" : `${prefix}/library/cantrips/thaumaturgy/v1/base-layers/thaumaturgy-base-layer-003-03.ogg`,
+                    },
+                    "004": {
+                        "03" : `${prefix}/library/cantrips/thaumaturgy/v1/base-layers/thaumaturgy-base-layer-004-03.ogg`,
+                    },
+
+                },
+                "flavour-layers": {
+                    "001": {
+                        "03" : `${prefix}/library/cantrips/thaumaturgy/v1/flavour-layers/thaumaturgy-flavour-layer-001-03.ogg`,
+                    },
+
+                },
+                "ominous-whispers": {
+                    "light": {
+                        "001" :  `${prefix}/library/cantrips/thaumaturgy/v1/ominous-whispers/thaumaturgy-ominous-whispers-light-001.ogg`,
+                    },
+                    "deep": {
+                        "001" :  `${prefix}/library/cantrips/thaumaturgy/v1/ominous-whispers/thaumaturgy-ominous-whispers-deep-001.ogg`,
+                    }
+                }
+            }
+        },
+"prestidigitation": {
+            "v1": {
+                "base-layers": {
+                    "001": {
+                        "03" : `${prefix}/library/cantrips/prestidigitation/v1/base-layers/prestidigitation-base-layer-001-03.ogg`,
+                    },
+                    "002": {
+                        "03" : `${prefix}/library/cantrips/prestidigitation/v1/base-layers/prestidigitation-base-layer-002-03.ogg`,
+                    },
+                    "003": {
+                        "03" : `${prefix}/library/cantrips/prestidigitation/v1/base-layers/prestidigitation-base-layer-003-03.ogg`,
+                    },
+                    "004": {
+                        "03" : `${prefix}/library/cantrips/prestidigitation/v1/base-layers/prestidigitation-base-layer-004-03.ogg`,
+                    },
+
+                },
+                "flavour-layers": {
+                    "001": {
+                        "03" : `${prefix}/library/cantrips/prestidigitation/v1/flavour-layers/prestidigitation-flavour-layer-001-03.ogg`,
+                    },
+
+                },
+            },
+        },
         "produce-flame": {
             "v1" : {
                 "001" : {
