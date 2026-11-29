@@ -462,6 +462,17 @@ export async function registerPSFXDatabase(prefix) {
                     }
                 },
             }
+        },
+        "chill-touch": {
+            "v1": {
+                "001": {
+                    "01" : `${prefix}/library/cantrips/chill-touch/v1/chill-touch-001-01.ogg`,
+                    "02" : `${prefix}/library/cantrips/chill-touch/v1/chill-touch-001-02.ogg`,
+                    "03" : `${prefix}/library/cantrips/chill-touch/v1/chill-touch-001-03.ogg`,
+                    "04" : `${prefix}/library/cantrips/chill-touch/v1/chill-touch-001-04.ogg`,
+                    "05" : `${prefix}/library/cantrips/chill-touch/v1/chill-touch-001-05.ogg`
+                },
+            }
         }
     }
     psfxDatabase["ranged-weapons"] = {
