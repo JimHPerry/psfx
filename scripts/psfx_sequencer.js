@@ -687,7 +687,35 @@ export async function registerPSFXDatabase(prefix) {
                             },
                         },
                     }                      
-                }
+                },
+       "identify":{
+            "designed":{
+                "arcane":{
+                    "001": [
+                        `${prefix}/library/1st-level-spells/identify/designed/arcane/identify-designed-arcane-001-01.ogg`,
+                        `${prefix}/library/1st-level-spells/identify/designed/arcane/identify-designed-arcane-001-02.ogg`,
+                        `${prefix}/library/1st-level-spells/identify/designed/arcane/identify-designed-arcane-001-03.ogg`,
+                        `${prefix}/library/1st-level-spells/identify/designed/arcane/identify-designed-arcane-001-04.ogg`,
+                        `${prefix}/library/1st-level-spells/identify/designed/arcane/identify-designed-arcane-001-05.ogg`
+                    ]
+                },
+            },
+            "layers":{
+                "001": [
+                    `${prefix}/library/1st-level-spells/identify/layers/identify-layer-001-01.ogg`,
+                    `${prefix}/library/1st-level-spells/identify/layers/identify-layer-001-02.ogg`,
+                    `${prefix}/library/1st-level-spells/identify/layers/identify-layer-001-03.ogg`,
+                    `${prefix}/library/1st-level-spells/identify/layers/identify-layer-001-04.ogg`,
+                    `${prefix}/library/1st-level-spells/identify/layers/identify-layer-001-05.ogg`
+                ],
+            },
+            "spellbook":{
+                "full": `${prefix}/library/1st-level-spells/identify/spellbook/identify-spellbook-full.ogg`
+            },
+            "themes":{
+                "arcane": `${prefix}/library/1st-level-spells/identify/themes/identify-theme-arcane.ogg`
+            }
+        }
 
   
     }
